@@ -1,0 +1,14 @@
+name: Count Unique IPs in Last 24 Hours
+description: |
+  Implemented a Bash script that accepts a log file in Common Log Format and counts the number of unique IP addresses that made requests in the last 24 hours.
+
+  The log format example:
+  192.168.1.1 - - [17/Sep/2025:18:30:25 +0000] "GET /index.html HTTP/1.1" 200 1234
+
+requirements: |
+  - The script accepts one argument: the name of the log file.
+  - It parses the log file and filters entries that have timestamps within the last 24 hours.
+  - It counts the number of unique IP addresses from these entries and outputs the count.
+  - The solution is implemented in the solution.sh script.
+
+entrypoint: ./solution.sh
